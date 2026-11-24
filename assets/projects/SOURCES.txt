@@ -1,13 +1,18 @@
 U-Science project showcase assets
 
-Homepage concept illustrations:
-ufish-concept.webp and uprobe-concept.webp
-Generated with the built-in GPT Image tool on 2026-10-05, then compressed
-to WebP without creative alterations. The illustration briefs were grounded
-in the public project READMEs and documentation linked below.
+Homepage concept illustrations (2026-11-24):
+ufish.webp, uprobe.webp and uchrom.webp
+Generated with openai/gpt-image-2.6-sunburst (via OpenRouter, transparent
+background), then trimmed and compressed to WebP without other changes. The
+prompts are in tools/illustrations/gen.sh and were grounded in the public
+project READMEs and documentation linked below.
 These are schematic concept illustrations, NOT microscopy measurements,
-model predictions, executable configuration examples, or experimental data.
-The complete prompts are preserved in illustration-prompts.txt.
+model predictions, Hi-C data or experimental results.
+
+Site icon: the u-science-lab GitHub organization avatar.
+
+Earlier illustrations (2026-10-05, GPT Image, no longer used) and their
+prompts: illustration-prompts.txt.
 
 Legacy reference assets (no longer displayed on the homepage):
 U-FISH overview figure (unmodified):
@@ -29,6 +34,9 @@ https://u-fish.readthedocs.io/en/latest/
 https://doi.org/10.1186/s13059-025-03736-x
 https://github.com/u-science-lab/U-Probe
 https://www.u-probe.org/
+https://github.com/u-science-lab/U-Chrom
+https://u-chrom-docs.u-science.org
+https://www.biorxiv.org/content/10.64898/2026.10.18.759996v1
 
 MIT License (U-FISH figure)
 

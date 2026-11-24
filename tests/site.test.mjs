@@ -5,10 +5,11 @@ import { createHash } from 'node:crypto';
 
 const root = new URL('../', import.meta.url);
 const html = await readFile(new URL('_site/index.html', root), 'utf8');
-test('homepage features only the two public research projects', () => {
+test('homepage features the three public research projects', () => {
   assert.match(html, /id="ufish-title"/);
   assert.match(html, /id="uprobe-title"/);
-  assert.equal((html.match(/<article /g) || []).length, 2);
+  assert.match(html, /id="uchrom-title"/);
+  assert.equal((html.match(/<article /g) || []).length, 3);
   assert.doesNotMatch(html, /digital.twin|autoFISH/i);
 });
 test('all local page assets and links exist in the deployment', async () => {
@@ -28,8 +29,7 @@ test('both pages use the current content-hashed stylesheet', async () => {
   }
 });
 test('concept illustrations are accessible and clearly distinguished from results', () => {
-  assert.match(html, /alt="Concept illustration: diverse FISH images/);
-  assert.match(html, /alt="Concept illustration: YAML-defined parts/);
-  assert.equal((html.match(/<figcaption>Concept illustration<\/figcaption>/g) || []).length, 2);
+  assert.equal((html.match(/alt="Concept illustration: /g) || []).length, 3);
+  assert.equal((html.match(/<figcaption>Concept illustration<\/figcaption>/g) || []).length, 3);
   assert.doesNotMatch(html, /Original figure|View figure|<video/i);
 });

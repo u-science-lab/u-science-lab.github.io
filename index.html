@@ -2,62 +2,151 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="U-Science — Open tools for scientific discovery.">
-  <meta name="theme-color" content="#f5f5ef">
-  <link rel="canonical" href="https://u-science-lab.github.io/">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/site.css?v=projects-3">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>U-Science — Open tools for scientific discovery</title>
+  <meta name="description" content="U-Science builds open, general-purpose tools for science. Projects include U-FISH, U-Probe and U-Chrom.">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0b0d" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://u-science-lab.github.io/">
+  <link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+  <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-  <header class="site-header wrap">
-    <a class="brand" href="/" aria-label="U-Science home">U–Science<span class="brand-dot" aria-hidden="true"></span></a>
-    <nav class="header-links" aria-label="Main navigation"><a href="#projects">Projects</a><a href="https://github.com/u-science-lab">GitHub ↗</a></nav>
-  </header>
-  <main>
-  <section class="hero wrap" aria-labelledby="intro-heading">
-    <p class="eyebrow">Understand. Build. Discover.</p>
-    <h1 id="intro-heading">Open tools for<br>scientific <em>discovery.</em></h1>
-    <p class="intro">Connecting scientific questions, software and experiments.</p>
-  </section>
-  <section id="projects" class="projects wrap" aria-labelledby="projects-heading">
-    <div class="section-heading"><div><p class="eyebrow">Research software</p><h2 id="projects-heading">Built for the work<br>behind the discovery.</h2></div><p>Open-source tools for<br> imaging-based spatial biology.</p></div>
-    <article class="project project-fish" aria-labelledby="ufish-title">
-      <div class="project-copy">
-        <p class="project-category"><span class="project-number">01</span> Image analysis</p>
-        <h3 id="ufish-title">U-FISH</h3>
-        <p class="project-tagline">Find the signal.<br> Keep the detail.</p>
-        <p class="project-description">Bring diverse FISH images into a unified signal representation, then locate fluorescent spots. A compact neural network makes detection practical across different image backgrounds, in both 2D and 3D.</p>
-        <ul class="capabilities" aria-label="U-FISH capabilities"><li>2D &amp; 3D detection</li><li>Python &amp; CLI</li><li>napari plugin</li></ul>
-        <div class="project-actions"><a class="button" href="https://u-fish.readthedocs.io/en/latest/">Explore U-FISH <span aria-hidden="true">↗</span></a><a class="source-link" href="https://github.com/u-science-lab/U-FISH">Source code ↗</a></div>
-        <a class="publication" href="https://doi.org/10.1186/s13059-025-03736-x"><span class="publication-dot" aria-hidden="true"></span>Genome Biology · 2025 <span aria-hidden="true">↗</span></a>
-      </div>
-      <figure class="project-visual concept-visual">
-        <a class="illustration-link" href="/assets/projects/ufish-concept.webp" target="_blank" rel="noopener" aria-label="Open U-FISH concept illustration at full size"><img src="/assets/projects/ufish-concept.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Concept illustration: diverse FISH images pass through UFish-Net to a unified signal representation and localized spots."></a>
-        <figcaption>Concept illustration</figcaption>
-      </figure>
-    </article>
-    <article class="project project-probe" aria-labelledby="uprobe-title">
-      <div class="project-copy">
-        <p class="project-category"><span class="project-number">02</span> Probe design</p>
-        <h3 id="uprobe-title">U-Probe</h3>
-        <p class="project-tagline">Your experiment.<br> Your probe architecture.</p>
-        <p class="project-description">Describe probe components and constraints in YAML, then assemble and filter candidates in a reproducible workflow. Use established FISH designs or create custom structures, with optional AI-agent assistance.</p>
-        <ul class="capabilities" aria-label="U-Probe capabilities"><li>Custom architectures</li><li>Automated quality checks</li><li>Agent-ready</li></ul>
-        <div class="project-actions"><a class="button" href="https://www.u-probe.org/">Explore U-Probe <span aria-hidden="true">↗</span></a><a class="source-link" href="https://github.com/u-science-lab/U-Probe">Source code ↗</a></div>
-        <a class="publication" href="https://www.biorxiv.org/content/10.64898/2026.04.12.717982v1"><span class="publication-dot" aria-hidden="true"></span>bioRxiv · Preprint <span aria-hidden="true">↗</span></a>
-      </div>
-      <figure class="project-visual concept-visual">
-        <a class="illustration-link" href="/assets/projects/uprobe-concept.webp" target="_blank" rel="noopener" aria-label="Open U-Probe concept illustration at full size"><img src="/assets/projects/uprobe-concept.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Concept illustration: YAML-defined parts, structure and constraints feed assembly and quality checks, yielding different FISH probe architectures."></a>
-        <figcaption>Concept illustration</figcaption>
-      </figure>
-    </article>
-  </section>
-  <div class="wrap">
-    <aside id="collaboration" class="collaboration"><h2>For collaborators</h2><p>Shared working documents are access-controlled and are not hosted on this website. Please contact the project collaborators for access to the original reference.</p></aside>
+
+<header class="topbar">
+  <a class="glass capsule brand" href="#top" aria-label="U-Science home"><img src="/assets/img/logo-120.webp" alt="" width="28" height="28">U-Science</a>
+  <nav class="glass capsule seg" aria-label="Sections">
+    <a href="#projects">Projects</a>
+    <a href="#mission">Mission</a>
+    <a href="#about">About</a>
+  </nav>
+  <div class="glass capsule links"><a class="pill" href="https://github.com/u-science-lab">GitHub <span aria-hidden="true">↗</span></a></div>
+</header>
+
+<main id="top">
+
+<section class="hero wrap" aria-labelledby="intro-heading">
+  <h1 id="intro-heading">Open tools for scientific discovery.</h1>
+  <p class="lede">General-purpose tools for science, built in the open.</p>
+  <div class="cta">
+    <a class="btn primary" href="#projects">Explore the projects</a>
+    <a class="btn glass" href="#mission">Our mission</a>
   </div>
-  </main>
-  <footer class="site-footer wrap"><span>U-Science</span><span>Built with curiosity.</span></footer>
+</section>
+
+<section id="projects" class="wrap" aria-labelledby="projects-h">
+  <p class="eyebrow">Projects</p>
+  <h2 id="projects-h">Tools you can use today.</h2>
+  <div class="cards">
+
+    <article class="glass-panel project" aria-labelledby="ufish-title">
+      <figure class="art">
+        <img src="/assets/projects/ufish.webp" width="1080" height="720" loading="lazy" alt="Concept illustration: a fluorescence image of a cell; where a sweep of light has passed, the background haze is gone and every spot is marked by a ring.">
+        <figcaption>Concept illustration</figcaption>
+      </figure>
+      <div class="copy">
+        <p class="kind">Image analysis</p>
+        <h3 id="ufish-title">U-FISH</h3>
+        <p class="tagline">Find the signal. Keep the detail.</p>
+        <p class="desc">Spot detection for FISH images of any background, in 2D and 3D.</p>
+        <div class="actions">
+          <a class="btn primary small" href="https://u-fish.readthedocs.io/en/latest/">Docs</a>
+          <a class="btn glass small" href="https://github.com/u-science-lab/U-FISH">Code</a>
+        </div>
+        <a class="pub" href="https://doi.org/10.1186/s13059-025-03736-x"><i aria-hidden="true"></i>Genome Biology · 2025 <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="glass-panel project" aria-labelledby="uprobe-title">
+      <figure class="art">
+        <img src="/assets/projects/uprobe.webp" width="1090" height="720" loading="lazy" alt="Concept illustration: probes built from interlocking parts bind along an RNA strand; one more probe is being assembled above it.">
+        <figcaption>Concept illustration</figcaption>
+      </figure>
+      <div class="copy">
+        <p class="kind">Probe design</p>
+        <h3 id="uprobe-title">U-Probe</h3>
+        <p class="tagline">Your experiment. Your probe architecture.</p>
+        <p class="desc">Describe probe parts in YAML; U-Probe assembles and checks the candidates.</p>
+        <div class="actions">
+          <a class="btn primary small" href="https://www.u-probe.org/">Website</a>
+          <a class="btn glass small" href="https://github.com/u-science-lab/U-Probe">Code</a>
+        </div>
+        <a class="pub" href="https://www.biorxiv.org/content/10.64898/2026.04.12.717982v1"><i aria-hidden="true"></i>bioRxiv · Preprint <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+    <article class="glass-panel project" aria-labelledby="uchrom-title">
+      <figure class="art">
+        <img src="/assets/projects/uchrom.webp" width="1069" height="720" loading="lazy" alt="Concept illustration: a chromatin fibre folds into three domains, each matching a domain on the contact map below it.">
+        <figcaption>Concept illustration</figcaption>
+      </figure>
+      <div class="copy">
+        <p class="kind">3D genome</p>
+        <h3 id="uchrom-title">U-Chrom</h3>
+        <p class="tagline">Every 3D genome assay. One toolkit.</p>
+        <p class="desc">Chromatin tracing, seqFISH+ and Hi-C of every kind in one data model.</p>
+        <div class="actions">
+          <a class="btn primary small" href="https://u-chrom-docs.u-science.org">Docs</a>
+          <a class="btn glass small" href="https://uchrom-browser.u-science.org">Try it</a>
+          <a class="btn glass small" href="https://github.com/u-science-lab/U-Chrom">Code</a>
+        </div>
+        <a class="pub" href="https://www.biorxiv.org/content/10.64898/2026.10.18.759996v1"><i aria-hidden="true"></i>bioRxiv · Preprint <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="mission" class="wrap" aria-labelledby="mission-h">
+  <p class="eyebrow">Mission</p>
+  <h2 id="mission-h">Universal tools for science.</h2>
+  <p class="lede sec">Research moves faster than the tools built for one experiment. We build general tools that fit the problem, that anyone can use, and that people and AI agents can run alike.</p>
+  <div class="tiles">
+    <div class="glass-panel tile">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4M5.3 5.3l2.8 2.8M15.9 15.9l2.8 2.8M18.7 5.3l-2.8 2.8M8.1 15.9l-2.8 2.8"/></svg></span>
+      <h3>Universal</h3>
+      <p>The “U” in each name. Built for a whole class of problems, not one dataset or one protocol.</p>
+    </div>
+    <div class="glass-panel tile">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></span>
+      <h3>Open</h3>
+      <p>Open source on GitHub, with documentation, tutorials and a paper behind each tool.</p>
+    </div>
+    <div class="glass-panel tile">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="3"/><path d="m7.5 10 3 2.5-3 2.5M13 15h3.5"/></svg></span>
+      <h3>Agent-ready</h3>
+      <p>U-Probe and U-Chrom ship skills, so coding agents such as Claude Code and Codex can use them.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="wrap" aria-labelledby="about-h">
+  <p class="eyebrow">About</p>
+  <h2 id="about-h">Science first, software that lasts.</h2>
+  <div class="about">
+    <div class="glass-panel tile wide">
+      <p class="big">U-Science builds general-purpose, open-source tools for science. Each starts from a real research question, comes with a paper, and stays open for others to build on. Our first tools are for imaging and genomics; the aim is wider.</p>
+    </div>
+    <div class="glass-panel tile">
+      <h3>Contribute</h3>
+      <p>Questions, bugs and ideas are welcome as issues on each project’s GitHub.</p>
+      <a class="btn glass small" href="https://github.com/u-science-lab">github.com/u-science-lab</a>
+    </div>
+    <div class="glass-panel tile" id="collaboration">
+      <h3>For collaborators</h3>
+      <p>Shared working documents are access-controlled and not hosted here. Please contact the project collaborators for access.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot">
+  <img src="/assets/img/logo-120.webp" alt="" width="40" height="40">
+  <p><b>U-Science</b> · <a href="https://github.com/u-science-lab">github.com/u-science-lab</a></p>
+  <p class="fine">Built with curiosity.</p>
+</footer>
+
 </body>
 </html>
